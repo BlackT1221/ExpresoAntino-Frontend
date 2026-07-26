@@ -145,7 +145,7 @@ function App() {
       </div>
       <footer className="dashboard-footer">
         <a
-          href={`${API_BASE_URL}/api/v1/shipments`}
+          href={`${API_BASE_URL}`}
           target="_blank"
           rel="noopener noreferrer"
         >
